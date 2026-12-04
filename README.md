@@ -6,7 +6,7 @@ three-phase inverter: PWM (20 kHz) on the high-side switches and plain
 GPIO on the low-side switches. The firmware is a port of an original
 PIC implementation to an Infineon AURIX microcontroller.
 
-**Target board:** AURIX TC275 Lite Kit  
+**Target board:** AURIX TC275 Lite Kit
 
 ## Repository contents
 
@@ -14,9 +14,10 @@ PIC implementation to an Infineon AURIX microcontroller.
 |------|---------|
 | `Cpu0_Main.c` | Main firmware for CPU0 (AURIX Development Studio): Hall-sensor commutation, PWM generation, brake handling, potentiometer reading and diagnostic mode |
 | `ESC PCB 3PWM.pdsprj` | Proteus project of the ESC (electronic speed controller) PCB |
+| `ESC PCB 3PWM - CADCAM.ZIP` | CAM/manufacturing files (Gerber) of the ESC PCB |
 | `.gitignore` | Prevents machine-specific Proteus `.workspace` files from being committed |
 | `README.md` | Project documentation |
-| `ESC PCB 3PWM - CADCAM.ZIP` | CAM/manufacturing files (Gerber) of the ESC PCB |
+
 ## Pin mapping
 
 Values taken from the `CONFIGURATION` section of `Cpu0_Main.c`.
